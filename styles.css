@@ -244,3 +244,44 @@ footer {
   .featured { flex: 1.2; }
   .schedule { flex: 0.8; }
 }
+
+/* Touchstone 4: preference selector and accessible form feedback. */
+[hidden] { display: none !important; }
+.preference-layout, .preference-actions {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+.preference-layout > * { min-width: 0; }
+.preference-actions { flex-direction: row; flex-wrap: wrap; margin: 1rem 0; }
+.preference-details {
+  background: var(--sage);
+  padding: 1.25rem;
+  border-radius: 0.5rem;
+}
+.secondary-button { background: var(--ivory); color: var(--forest); }
+button:disabled { opacity: 0.55; cursor: not-allowed; }
+.feedback:empty { display: none; }
+.feedback, .saved-class-note, .field-error {
+  font-size: 0.95rem;
+  font-weight: bold;
+  display: block;
+  margin-top: 0.5rem;
+}
+.feedback:not(:empty), .saved-class-note:not([hidden]) {
+  padding: 0.75rem;
+  background: var(--sage);
+  border-radius: 0.35rem;
+  color: var(--forest);
+}
+.field-error { color: var(--charcoal); }
+.field-error[hidden] { display: none; }
+[aria-invalid="true"] {
+  outline: 2px solid var(--charcoal);
+  outline-offset: 1px;
+  border-style: dashed;
+}
+@media (min-width: 700px) {
+  .preference-layout { flex-direction: row; align-items: stretch; }
+  .preference-layout > * { flex: 1; }
+}

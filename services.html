@@ -5,6 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Services - Riverbend Yoga Studio</title>
   <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
 </head>
 <body class="services-page">
   <header>
@@ -33,6 +34,33 @@
         <li><strong>Restorative yoga:</strong> Supported poses and
             a relaxed pace, with time to rest between movements.</li>
       </ul>
+    </section>
+    <section class="panel preference-panel" id="class-preference" hidden>
+      <h2>Choose Your Preferred Class</h2>
+      <p>Not sure where to start? Select a class to see what to expect, then save
+         your preference to pre-fill the class interest on our Events page.</p>
+      <div class="preference-layout">
+        <div>
+          <label for="preferred-class">Which class interests you?</label>
+          <select id="preferred-class">
+            <option value="">Choose a yoga class</option>
+            <option>Gentle yoga</option>
+            <option>Vinyasa yoga</option>
+            <option>Restorative yoga</option>
+            <option>Private session</option>
+          </select>
+          <div class="preference-actions">
+            <button type="button" id="save-preference" disabled>Save Preference</button>
+            <button type="button" id="clear-preference" class="secondary-button" disabled>Clear Preference</button>
+          </div>
+          <p id="preference-status" class="feedback" role="status" aria-live="polite"></p>
+        </div>
+        <div class="preference-details" id="preference-details" aria-live="polite">
+          <h3 id="preference-title">Find a class that fits you</h3>
+          <p id="preference-description">Choose a class above to learn more about its pace and purpose.</p>
+          <a href="events.html#request-spot" id="preference-link" hidden>Request class information</a>
+        </div>
+      </div>
     </section>
     <div class="section-row">
     <section class="panel">

@@ -5,6 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Events - Riverbend Yoga Studio</title>
   <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
 </head>
 <body class="events-page">
   <header>
@@ -42,7 +43,7 @@
       <h2>Request a Spot</h2>
       <p>This interest form is a website prototype. It does not
          send requests or confirm reservations.</p>
-      <form action="events.html" method="post">
+      <form action="events.html" method="post" id="interest-form">
         <div class="form-row">
         <fieldset>
           <legend>Contact Information</legend>
@@ -63,7 +64,7 @@
         <fieldset>
           <legend>Class or Workshop Interest</legend>
           <p><label for="interest">Class or event (required)</label><br>
-             <select id="interest" name="interest" required>
+             <select id="interest" name="interest" aria-describedby="saved-class-note" required>
                <option value="">Choose a class or event</option>
                <option>Gentle yoga</option>
                <option>Vinyasa yoga</option>
@@ -72,7 +73,8 @@
                <option>Introduction to Yoga workshop</option>
                <option>Mindful Movement and Breathing workshop</option>
                <option>Restorative Yoga workshop</option>
-             </select></p>
+             </select>
+             <span id="saved-class-note" class="saved-class-note" role="status" hidden></span></p>
           <p><label for="experience">Experience level (required)
              </label><br>
              <select id="experience" name="experience" required>
@@ -87,6 +89,7 @@
         </fieldset>
         </div>
         <p><button type="submit">Request a Spot</button></p>
+        <p id="form-status" class="feedback" role="status" aria-live="polite"></p>
       </form>
     </section>
   </main>
