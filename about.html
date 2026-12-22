@@ -4,25 +4,31 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>About - Riverbend Yoga Studio</title>
+  <link rel="stylesheet" href="styles.css">
 </head>
-<body>
+<body class="about-page">
   <header>
-    <a href="#main-content">Skip to main content</a>
-    <nav aria-label="Main navigation">
+    <a class="skip-link" href="#main-content">Skip to main content</a>
+    <div class="header-inner">
+      <a class="brand" href="index.html">Riverbend <span>Yoga Studio</span></a>
+      <nav aria-label="Main navigation">
       <ul>
         <li><a href="index.html">Home</a></li>
         <li><a href="services.html">Services</a></li>
         <li><a href="about.html" aria-current="page">About</a></li>
         <li><a href="events.html">Events</a></li>
       </ul>
-    </nav>
+      </nav>
+    </div>
   </header>
   <main id="main-content">
     <h1>About Riverbend Yoga Studio</h1>
-    <section>
+    <section class="panel">
       <h2>Meet Our Instructors</h2>
-      <img src="media/yoga-instructor_c.png" width="300" height="300"
+      <div class="split instructors">
+      <img src="media/yoga-instructor_c.png" width="1200" height="1200"
            alt="Riverbend yoga instructor holding a rolled black mat">
+      <div class="copy">
       <article>
         <h3>Gentle Yoga Instructor</h3>
         <p>Our gentle yoga instructor specializes in welcoming new
@@ -33,14 +39,17 @@
         <p>Our instructor supports students with guided flow classes,
            relaxation techniques, and options for different levels.</p>
       </article>
+      </div>
+      </div>
     </section>
-    <section>
+    <div class="section-row">
+    <section class="panel">
       <h2>Accessibility and Accommodations</h2>
       <p>Students may choose seated or supported movement options.
          Ask about accommodations before your visit so we can
          discuss your individual needs.</p>
     </section>
-    <section>
+    <section class="panel">
       <h2>Studio Policies</h2>
       <ul>
         <li>Arrive a few minutes before your class begins.</li>
@@ -49,9 +58,10 @@
         <li>Contact the studio if you need to cancel a reservation.</li>
       </ul>
     </section>
-    <section>
+    </div>
+    <section class="panel media-section">
       <h2>Get to Know the Studio</h2>
-      <video controls width="300"
+      <video controls width="640" preload="metadata"
              poster="media/yoga-preview-check.jpg">
         <source src="media/yoga-intro_c.mp4" type="video/mp4">
         Your browser does not support video playback.

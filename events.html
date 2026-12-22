@@ -4,47 +4,54 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Events - Riverbend Yoga Studio</title>
+  <link rel="stylesheet" href="styles.css">
 </head>
-<body>
+<body class="events-page">
   <header>
-    <a href="#main-content">Skip to main content</a>
-    <nav aria-label="Main navigation">
+    <a class="skip-link" href="#main-content">Skip to main content</a>
+    <div class="header-inner">
+      <a class="brand" href="index.html">Riverbend <span>Yoga Studio</span></a>
+      <nav aria-label="Main navigation">
       <ul>
         <li><a href="index.html">Home</a></li>
         <li><a href="services.html">Services</a></li>
         <li><a href="about.html">About</a></li>
         <li><a href="events.html" aria-current="page">Events</a></li>
       </ul>
-    </nav>
+      </nav>
+    </div>
   </header>
   <main id="main-content">
     <h1>Workshops and Events</h1>
-    <section>
+    <section class="panel">
       <h2>Sample Monthly Workshops</h2>
-      <ul>
+      <div class="split workshop">
+      <ul class="copy">
         <li>First Saturday: Introduction to Yoga</li>
         <li>Second Saturday: Mindful Movement and Breathing</li>
         <li>Third Saturday: Restorative Yoga Workshop</li>
       </ul>
       <figure>
-        <img src="media/yoga-workshop_c.png" width="300" height="184"
+        <img src="media/yoga-workshop_c.png" width="1200" height="737"
              alt="Instructor facing a group seated on yoga mats">
         <figcaption>Students practice together in a guided workshop.</figcaption>
       </figure>
+      </div>
     </section>
-    <section id="request-spot">
+    <section class="panel" id="request-spot">
       <h2>Request a Spot</h2>
       <p>This interest form is a website prototype. It does not
          send requests or confirm reservations.</p>
       <form action="events.html" method="post">
+        <div class="form-row">
         <fieldset>
           <legend>Contact Information</legend>
           <p><label for="name">Full name (required)</label><br>
-             <input type="text" id="name" name="name" required></p>
+             <input type="text" id="name" name="name" autocomplete="name" required></p>
           <p><label for="email">Email (required)</label><br>
-             <input type="email" id="email" name="email" required></p>
+             <input type="email" id="email" name="email" autocomplete="email" required></p>
           <p><label for="phone">Phone number (optional)</label><br>
-             <input type="tel" id="phone" name="phone"></p>
+             <input type="tel" id="phone" name="phone" autocomplete="tel"></p>
           <p><label for="contact">Preferred contact method (required)
              </label><br>
              <select id="contact" name="contact" required>
@@ -78,6 +85,7 @@
              <textarea id="message" name="message"
                        rows="4" cols="30"></textarea></p>
         </fieldset>
+        </div>
         <p><button type="submit">Request a Spot</button></p>
       </form>
     </section>

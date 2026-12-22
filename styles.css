@@ -1,0 +1,246 @@
+/* Riverbend Yoga Studio — shared visual design, mobile first */
+:root {
+  --forest: #28483c;
+  --sage: #bbcbb8;
+  --ivory: #f7f4ec;
+  --charcoal: #292929;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: var(--ivory);
+  color: var(--charcoal);
+  font: 1.0625rem/1.65 Arial, sans-serif;
+}
+
+h1, h2, h3 {
+  color: var(--forest);
+  font-family: Georgia, serif;
+  line-height: 1.2;
+  margin: 0 0 1rem;
+}
+
+h1 {
+  font-size: 2.25rem;
+  margin-bottom: 1.5rem;
+}
+
+h2 { font-size: 1.65rem; }
+h3 { font-size: 1.25rem; }
+p { margin: 0 0 1rem; }
+p:last-child { margin-bottom: 0; }
+
+a { color: var(--forest); font-weight: bold; text-underline-offset: 3px; }
+a:hover { text-decoration-thickness: 2px; }
+a:focus-visible, button:focus-visible, input:focus-visible,
+select:focus-visible, textarea:focus-visible {
+  outline: 3px solid var(--forest);
+  outline-offset: 3px;
+}
+
+/* Navigation can wrap on small screens. */
+header {
+  border-bottom: 2px solid var(--sage);
+}
+
+.header-inner {
+  max-width: 76rem;
+  margin: auto;
+  padding: 1rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.brand {
+  font: bold 1.65rem/1.1 Georgia, serif;
+  text-decoration: none;
+  align-self: flex-start;
+}
+
+.brand span {
+  display: block;
+  font: bold 0.75rem/1.5 Arial, sans-serif;
+  letter-spacing: 0.09em;
+  text-transform: uppercase;
+}
+
+nav ul {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+nav a {
+  display: block;
+  padding: 0.65rem 0.85rem;
+  border-radius: 0.35rem;
+  text-decoration: none;
+}
+
+nav a[aria-current="page"], nav a:hover {
+  background: var(--forest);
+  color: var(--ivory);
+}
+
+.skip-link {
+  position: absolute;
+  left: 1rem;
+  top: -10rem;
+  z-index: 1;
+  padding: 0.75rem 1rem;
+  background: var(--ivory);
+}
+
+.skip-link:focus { top: 1rem; }
+
+/* All pages share the same content width and section spacing. */
+main {
+  max-width: 76rem;
+  margin: auto;
+  padding: 2rem 1rem 3rem;
+}
+
+section, .section-row { margin-bottom: 1.5rem; }
+.section-row > section { margin: 0; }
+
+.panel {
+  padding: 1.25rem;
+  border: 1px solid var(--sage);
+  border-radius: 0.75rem;
+}
+
+.section-row, .split, .form-row {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.section-row > *, .split > *, .form-row > * {
+  min-width: 0;
+}
+
+.mission {
+  background: var(--sage);
+  border-radius: 0.75rem;
+  padding: 1.25rem;
+  align-items: center;
+}
+
+img, video {
+  display: block;
+  max-width: 100%;
+  height: auto;
+  border-radius: 0.5rem;
+}
+
+.mission img, picture, picture img, figure img {
+  width: 100%;
+}
+
+picture { display: block; margin: 1rem 0; }
+.featured picture img { max-height: 22rem; object-fit: cover; }
+figure { margin: 0; }
+figcaption { margin-top: 0.5rem; font-size: 0.95rem; }
+
+ul { padding-left: 1.25rem; margin: 0 0 1rem; }
+li + li { margin-top: 0.5rem; }
+nav li + li { margin-top: 0; }
+
+.schedule { background: var(--sage); }
+.schedule-list, .class-list { list-style: none; padding: 0; }
+.schedule-list li { padding: 0.85rem 0; border-bottom: 1px solid var(--forest); }
+.schedule-list strong, .class-list strong { display: block; color: var(--forest); }
+
+.class-list {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  margin: 0;
+}
+
+.class-list li {
+  background: var(--sage);
+  border-radius: 0.5rem;
+  padding: 1.25rem;
+  margin: 0;
+}
+
+.instructors img { width: 100%; max-width: 24rem; }
+.instructors article + article { margin-top: 1.5rem; }
+.media-section video { width: 100%; max-width: 40rem; margin-bottom: 1rem; }
+
+/* Large, readable form controls, kept in their original fieldsets. */
+fieldset {
+  min-width: 0;
+  margin: 0;
+  padding: 1rem;
+  border: 1px solid var(--forest);
+  border-radius: 0.5rem;
+}
+
+legend { font-weight: bold; color: var(--forest); padding: 0 0.35rem; }
+label { font-weight: bold; }
+input, select, textarea {
+  width: 100%;
+  min-height: 2.75rem;
+  margin-top: 0.3rem;
+  padding: 0.65rem;
+  border: 1px solid var(--forest);
+  border-radius: 0.3rem;
+  background: var(--ivory);
+  color: var(--charcoal);
+  font: inherit;
+}
+
+textarea { resize: vertical; }
+form > p { margin-top: 1.25rem; }
+
+.button, button {
+  display: inline-block;
+  background: var(--forest);
+  color: var(--ivory);
+  border: 2px solid var(--forest);
+  padding: 0.65rem 1rem;
+  border-radius: 0.35rem;
+  font: bold 1rem/1.5 Arial, sans-serif;
+  text-decoration: none;
+  cursor: pointer;
+  text-align: center;
+}
+
+.button:hover, button:hover {
+  background: var(--ivory);
+  color: var(--forest);
+}
+
+footer {
+  background: var(--forest);
+  color: var(--ivory);
+  text-align: center;
+  padding: 1.5rem 1rem;
+}
+
+/* Larger screens have room for horizontal navigation and two-column layouts. */
+@media (min-width: 700px) {
+  .header-inner { flex-direction: row; align-items: center; justify-content: space-between; padding: 1.25rem 2rem; }
+  main { padding: 2.5rem 2rem 3rem; }
+  h1 { font-size: 3rem; }
+  .panel, .mission { padding: 1.75rem; }
+  .section-row, .split, .form-row, .class-list { flex-direction: row; }
+  .section-row > *, .form-row > *, .class-list > * { flex: 1; }
+  .mission .copy { flex: 1; }
+  .mission img { width: 53%; }
+  .instructors img { width: 36%; align-self: flex-start; }
+  .instructors .copy, .workshop .copy { flex: 1; }
+  .workshop figure { width: 48%; }
+  .featured { flex: 1.2; }
+  .schedule { flex: 0.8; }
+}

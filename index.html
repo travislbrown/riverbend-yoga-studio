@@ -4,52 +4,61 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Home - Riverbend Yoga Studio</title>
+  <link rel="stylesheet" href="styles.css">
 </head>
-<body>
+<body class="index-page">
   <header>
-    <a href="#main-content">Skip to main content</a>
-    <nav aria-label="Main navigation">
+    <a class="skip-link" href="#main-content">Skip to main content</a>
+    <div class="header-inner">
+      <a class="brand" href="index.html">Riverbend <span>Yoga Studio</span></a>
+      <nav aria-label="Main navigation">
       <ul>
         <li><a href="index.html" aria-current="page">Home</a></li>
         <li><a href="services.html">Services</a></li>
         <li><a href="about.html">About</a></li>
         <li><a href="events.html">Events</a></li>
       </ul>
-    </nav>
+      </nav>
+    </div>
   </header>
   <main id="main-content">
     <h1>Welcome to Riverbend Yoga Studio</h1>
-    <section>
-      <h2>Our Mission</h2>
-      <img src="media/yoga-studio_c.png" width="300" height="172"
+    <section class="mission split">
+      <div class="copy">
+        <h2>Our Mission</h2>
+        <p>We provide a welcoming place to move, breathe, and practice
+           yoga at your own pace.</p>
+        <p>New to yoga? No experience is necessary. Our classes offer
+           options for different comfort and experience levels.</p>
+        <p><a class="button" href="events.html#request-spot">Request class information</a></p>
+      </div>
+      <img src="media/yoga-studio_c.png" width="1200" height="686"
            alt="Sunlit yoga studio with mats on the wooden floor">
-      <p>We provide a welcoming place to move, breathe, and practice
-         yoga at your own pace.</p>
-      <p>New to yoga? No experience is necessary. Our classes offer
-         options for different comfort and experience levels.</p>
     </section>
-    <section>
-      <h2>Featured Class: Gentle Yoga</h2>
-      <p>Build confidence with slower movements and mindful breathing.
-         More advanced poses are always optional.</p>
-      <picture>
-        <source media="(min-width: 700px)"
-                srcset="media/yoga-feature-large_c.png"
-                width="600" height="400">
-        <img src="media/yoga-feature-small_c.png" width="300"
-             height="300" alt="Yoga practitioner balancing on both hands">
-      </picture>
-      <p><a href="services.html">Explore our yoga classes</a></p>
-    </section>
-    <section>
-      <h2>Sample Weekly Schedule</h2>
-      <ul>
-        <li>Monday and Wednesday mornings: Gentle yoga</li>
-        <li>Tuesday and Thursday evenings: Vinyasa yoga</li>
-        <li>Saturday mornings: Restorative yoga</li>
-      </ul>
-      <p><a href="events.html">Request class or workshop information</a></p>
-    </section>
+    <div class="section-row">
+      <section class="panel featured">
+        <h2>Featured Class: Gentle Yoga</h2>
+        <p>Build confidence with slower movements and mindful breathing.
+           More advanced poses are always optional.</p>
+        <picture>
+          <source media="(min-width: 700px)"
+                  srcset="media/yoga-feature-large_c.png"
+                  width="1200" height="800">
+          <img src="media/yoga-feature-small_c.png" width="800"
+               height="800" alt="Yoga practitioner balancing on both hands">
+        </picture>
+        <p><a href="services.html">Explore our yoga classes</a></p>
+      </section>
+      <section class="panel schedule">
+        <h2>Sample Weekly Schedule</h2>
+        <ul class="schedule-list">
+          <li><strong>Monday and Wednesday mornings</strong>Gentle yoga</li>
+          <li><strong>Tuesday and Thursday evenings</strong>Vinyasa yoga</li>
+          <li><strong>Saturday mornings</strong>Restorative yoga</li>
+        </ul>
+        <p><a href="events.html">Request class or workshop information</a></p>
+      </section>
+    </div>
   </main>
   <footer>
     <p>Riverbend Yoga Studio</p>
